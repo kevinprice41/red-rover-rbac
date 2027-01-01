@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: rbac
+  namespace: foundations
+data:
+  issuerUrl: https://auth.REPLACE_WITH_ENVIRONMENT_DOMAIN/realms/red-rover
+  jwksUrl: http://keycloak.identity.svc:8080/realms/red-rover/protocol/openid-connect/certs
+  clickhouseHost: clickhouse-data.data.svc.cluster.local
+  bootstrapAdmins: user-187
