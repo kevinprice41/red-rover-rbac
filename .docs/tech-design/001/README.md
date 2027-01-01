@@ -8,7 +8,7 @@
 | supersedes | none |
 | baseline | empty repository |
 | repository | `red-rover-rbac` |
-| status | review |
+| status | implemented |
 
 Repository history: [`../README.md`](../README.md).
 
